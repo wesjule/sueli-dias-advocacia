@@ -1,0 +1,9 @@
+_ambiente/
+_saida/
+_trabalho/
+__pycache__/
+*.wav
+*.mp3
+.env
+.claude-sueli/
+.sueli-whatsapp/
